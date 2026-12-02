@@ -1,0 +1,12 @@
+schema_version = 3
+id = "clear-prose"
+name = "Clear prose"
+version = "3"
+summary = "Concise, complete sentences with enough context to stand alone."
+
+# This turn's one prose style (the most specific switch wins among style mods).
+[[hooks.turn]]
+action = "add_text"
+target = "system"
+slot = "style"
+file = "style.md"

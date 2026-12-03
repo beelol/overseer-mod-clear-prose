@@ -1,6 +1,8 @@
 # Clear prose, an Overseer mod
 
-A recipe for Overseer: a prose style that asks for concise, complete sentences that stand alone. The style text is `style.md`.
+A recipe for [Overseer](https://beelol.github.io/overseer-site/), a Mac app for running coding agents: a prose style that asks for concise, complete sentences that stand alone. The style text is `style.md`.
+
+To install it, open the Mods menu in Overseer, choose **Install from GitHub…** and enter `github.com/beelol/overseer-mod-clear-prose@v3`.
 
 ## License
 
